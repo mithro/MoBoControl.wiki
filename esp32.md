@@ -18,6 +18,7 @@ esptool.py --chip esp32 --port /dev/ttyUSB0 --baud 460800 write_flash -z 0x1000 
 from machine import UART
 uart = UART(1, baudrate=115200, tx=13, rx=35, bits=8, parity=None, stop=1, invert=UART.INV_RX )
 while True: uart.read()
+uart.write(b'ghi')
 
 
 
