@@ -26,6 +26,14 @@ led.value(1)
 # turn on the mobo
 pulse_power()
 
+# check the power LED
+led_sense1 = Pin(12, Pin.IN)
+while True: led_sense1.value()
+
+# check the 3.3 v header on SuperMicro pin 5
+led_sense1 = Pin(12, Pin.IN, Pin.PULL_UP)
+while True: led_sense1.value()
+
 
 
 from machine import UART
