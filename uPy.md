@@ -1,3 +1,6 @@
+
+https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf
+
 https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Fanfroholic%2FMoBoControl%2Fblob%2Fmain%2Fcad%2FMoBoControl.kicad_sch
 
 
