@@ -5,6 +5,9 @@ dtoverlay=i2c-gpio,i2c_gpio_sda=27,i2c_gpio_scl=17
 
 ExecStart=/bin/sh -c "/usr/bin/echo 1 > /sys/class/leds/sshd/brightness"
 
+
+$ pip install smbus
+
 ```
 # pip install smbus
 
