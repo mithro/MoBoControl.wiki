@@ -3,12 +3,12 @@ https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments
 
 https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Fanfroholic%2FMoBoControl%2Fblob%2Fmain%2Fcad%2FMoBoControl.kicad_sch
 
-
+```
 pig@raspberrypi:~ $ tail /boot/firmware/config.txt
 [all]
 dtoverlay=gpio-led,gpio=24,label=sshd
 dtoverlay=i2c-gpio,i2c_gpio_sda=27,i2c_gpio_scl=17
-
+```
 ExecStart=/bin/sh -c "/usr/bin/echo 1 > /sys/class/leds/sshd/brightness"
 
 
