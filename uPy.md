@@ -22,7 +22,10 @@ ExecStart=/bin/sh -c "/usr/bin/echo 1 > /sys/class/leds/sshd/brightness"
 ```
 # pip install smbus
 
+>>> from smbus import SMBus
 >>> i2cbus = SMBus(11)
+
+# write_byte_data(addr, cmd, val)
 
 >>> i2cbus.read_byte_data(0x20, 0x12)
 0
