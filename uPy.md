@@ -29,7 +29,7 @@ ExecStart=/bin/sh -c "/usr/bin/echo 1 > /sys/class/leds/sshd/brightness"
  * bit 7 (1 index): 0b01000000 = 0x40 = 64
 
 ```
-# pip install smbus
+# pip install smbus # (maybe?) apt-get install python3-smbus
 >>> from smbus import SMBus
 >>> i2cbus = SMBus(11)
 
